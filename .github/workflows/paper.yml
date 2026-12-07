@@ -1,7 +1,7 @@
 name: salvation-paper-trader
 on:
   schedule:
-    - cron: "20 * * * *"
+    - cron: "20 * * * *"      # every hour at :20 UTC
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -13,16 +13,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install yfinance pandas numpy tabulate
-      - run: python salvation_paper_sim.py
-      - name: Save results
+      - name: Run simulator and save results (conflict-safe)
         run: |
           git config user.name "salvation-bot"
           git config user.email "salvation-bot@users.noreply.github.com"
-          git add paper_trading
-          git diff --cached --quiet || git commit -m "paper trading update $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase
-          git push
+          for attempt in 1 2 3 4 5; do
+            # always start from the newest saved state, so two runs can never conflict
+            git fetch origin main
+            git reset --hard origin/main
+            python salvation_paper_sim.py
+            git add paper_trading
+            if git diff --cached --quiet; then
+              echo "No changes to save."
+              exit 0
+            fi
+            git commit -m "paper trading update $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push origin HEAD:main; then
+              echo "Results saved (attempt $attempt)."
+              exit 0
+            fi
+            echo "Push rejected: another run saved first. Re-running on the latest state (attempt $attempt)."
+            sleep $((attempt * 10))
+          done
+          echo "Could not save after 5 attempts."
+          exit 1
