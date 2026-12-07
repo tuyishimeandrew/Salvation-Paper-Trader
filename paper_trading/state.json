@@ -1,0 +1,58 @@
+{
+  "EURUSD": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": -1
+    },
+    "last_close": 1.08236825466156
+  },
+  "GBPUSD": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": -1
+    },
+    "last_close": 1.2985495328903198
+  },
+  "AUDUSD": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": -1
+    },
+    "last_close": 0.6585879921913147
+  },
+  "NZDUSD": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": -1
+    },
+    "last_close": 0.5380104184150696
+  },
+  "USDJPY": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": 1
+    },
+    "last_close": 160.9010009765625
+  },
+  "USDCHF": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": 1
+    },
+    "last_close": 0.8531399965286255
+  },
+  "USDCAD": {
+    "last_end": "2026-12-07 04:00:00+00:00",
+    "pos": {},
+    "pending": {
+      "TREND": -1
+    },
+    "last_close": 1.4229899644851685
+  }
+}
