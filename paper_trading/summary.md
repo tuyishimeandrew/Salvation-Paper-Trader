@@ -1,8 +1,10 @@
-# Project Salvation - FX 50/50 paper trading
+# Project Salvation - FX paper trading
 
-Forward test start: 2026-12-07 00:00 UTC | updated: 2026-12-07 05:45 UTC
-All figures NET of costs (pips).
+Start: 2026-12-07 UTC | updated: 2026-12-07 08:47 UTC
+All figures NET of costs (pips). CORE = researched pairs; EXTENDED = added pairs with assumed costs.
+Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.csv
 
 No closed trades yet.
 
-## Open positions: 0
+## Open 4h positions: 28
+(Asia breakout trades are recorded once each day completes, after 15:15 UTC.)
