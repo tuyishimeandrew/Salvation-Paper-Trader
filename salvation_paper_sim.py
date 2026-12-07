@@ -1,22 +1,28 @@
 # -*- coding: utf-8 -*-
 """
-PROJECT SALVATION - FREE CLOUD PAPER TRADER v2 (GitHub Actions + Yahoo hourly -> 4h UTC bars)
+PROJECT SALVATION - FREE CLOUD PAPER TRADER v3 (GitHub Actions + Yahoo Finance)
 
-BASELINE (unchanged, frozen since 7 Dec 2026 00:00 UTC)
+4-HOUR SLEEVES (Yahoo hourly -> 4h UTC bars)
   REVERSAL   : z = 6-bar log move / (120-bar std of 4h log returns, shifted 1 bar, x sqrt(6)).
                |z| >= 1.5 at bar close -> trade AGAINST the move at the NEXT bar open, exit at close of 3rd bar.
   TREND      : sign(close - close 90 bars ago) -> enter next bar open, exit at close of 30th bar.
-  ENSEMBLE   : 50/50 REVERSAL + TREND.
+  BASELINE   : 50/50 REVERSAL + TREND (frozen since 7 Dec 2026 00:00 UTC).
+  REV_Z2     : REVERSAL with |z| >= 2.0.
+  REV_SMART  : REVERSAL + early exit at the 20-bar average + stop at 2 x ATR(14).
+  REV_NOROLL : REVERSAL but no entries signalled at the 20:00-24:00 UTC bar close.
 
-VARIANTS (frozen 7 Dec 2026, each tracked separately, never mixed into the baseline ensemble)
-  REV_Z2     : same as REVERSAL but needs |z| >= 2.0 (fewer, bigger overshoots -> cost is a smaller share).
-  REV_SMART  : |z| >= 1.5; exit early when the close returns to the 20-bar average; stop = 2 x ATR(14) at signal;
-               otherwise exit at close of 3rd bar.
-  REV_NOROLL : same as REVERSAL but never enters in the 20:00-24:00 UTC bar (rollover = widest spreads).
+15-MINUTE SLEEVE (Yahoo 15m bars)  -- added 7 Dec 2026, frozen, forward test starts 7 Dec 2026
+  ASIA_BREAKOUT_30_45 on EURUSD, GBPUSD, USDJPY:
+    Asia range  = high/low of the 15m bars starting 00:00 .. 06:45 UTC.
+    Signal bar  = the completed 07:00-07:15 UTC bar. Close > Asia high -> BUY; close < Asia low -> SELL.
+    Entry       = open of the 07:15 bar (next bar; no look-ahead). One trade per pair per day.
+    Exits       = stop 30 pips, target 45 pips (R:R 1:1.5), else close of the 32nd bar held (15:15 UTC).
+                  If one bar touches both stop and target, the STOP is assumed first (conservative).
+                  A bar that opens through the stop fills at that open.
+    Costs       = EURUSD 1.0, GBPUSD 1.4, USDJPY 1.0 pips round trip (same as the research).
+    Data check  = day skipped if fewer than 24 of the 28 Asia bars, or the 07:00 or 07:15 bar, are missing.
 
-All sleeves: completed 4h bars only, signal at bar close -> fill next bar open (no look-ahead); one position per
-sleeve per pair; everything closed at the close of a bar ending Fri >= 20:00 UTC; research round-trip costs.
-Stops use bar high/low; a gap through the stop fills at the bar open. Missed runs are replayed in order.
+All sleeves use completed bars only. Missed runs are replayed in order (results do not depend on run timing).
 """
 import json, os
 from pathlib import Path
@@ -36,14 +42,25 @@ SLEEVES = {
     "REV_NOROLL": {"kind": "rev", "z": 1.5, "hold": 3, "skip_fill_hours": [20]},
 }
 ENSEMBLE = {"REVERSAL": 0.5, "TREND": 0.5}
+
+ASIA_NAME = "ASIA_BREAKOUT_30_45"
+ASIA_PAIRS = ["EURUSD", "GBPUSD", "USDJPY"]
+ASIA_COST = {"EURUSD": 1.0, "GBPUSD": 1.4, "USDJPY": 1.0}
+ASIA_START_DAY = pd.Timestamp("2026-12-07", tz="UTC")
+ASIA_SL, ASIA_TP, ASIA_MAX_BARS = 30.0, 45.0, 32
+ASIA_MIN_RANGE_BARS = 24
+
+SLEEVE_ORDER = list(SLEEVES) + [ASIA_NAME]
 OUT = Path(os.environ.get("SALVATION_OUT", "paper_trading"))
 
 
-def fetch_h1(ticker: str) -> pd.DataFrame:
+# ------------------------------------------------------------------ data
+def fetch_yahoo(ticker: str, interval: str = "1h") -> pd.DataFrame:
     import yfinance as yf
-    df = yf.download(ticker, period="180d", interval="1h", progress=False, auto_adjust=False, threads=False)
+    period = "180d" if interval == "1h" else "59d"
+    df = yf.download(ticker, period=period, interval=interval, progress=False, auto_adjust=False, threads=False)
     if df is None or df.empty:
-        raise RuntimeError(f"no data for {ticker}")
+        raise RuntimeError(f"no {interval} data for {ticker}")
     if isinstance(df.columns, pd.MultiIndex):
         df.columns = df.columns.get_level_values(0)
     df = df.rename(columns=str.lower)[["open", "high", "low", "close"]].astype(float).dropna()
@@ -63,8 +80,13 @@ def is_weekend(end: pd.Timestamp) -> bool:
     return (end.dayofweek == 4 and end.hour >= 20) or end.dayofweek >= 5
 
 
+def _pip(pair: str) -> float:
+    return 0.01 if pair.endswith("JPY") else 0.0001
+
+
+# ------------------------------------------------------------------ 4h sleeves
 def _migrate(ps: dict) -> dict:
-    """v1 state (pos/pending shared by REVERSAL+TREND) -> v2 per-sleeve state."""
+    """v1 state (pos/pending shared by REVERSAL+TREND) -> per-sleeve state."""
     if "sleeves" in ps:
         return ps
     sl = {}
@@ -79,7 +101,7 @@ def _migrate(ps: dict) -> dict:
 
 
 def process_pair(name: str, bars: pd.DataFrame, ps: dict, closed_rows: list) -> None:
-    pip = 0.01 if name.endswith("JPY") else 0.0001
+    pip = _pip(name)
     c, h, l, o = bars["close"], bars["high"], bars["low"], bars["open"]
     lr = np.log(c).diff()
     vol = lr.rolling(VOL_WIN, min_periods=VOL_WIN).std().shift(1) * np.sqrt(MOVE_BARS)
@@ -96,7 +118,7 @@ def process_pair(name: str, bars: pd.DataFrame, ps: dict, closed_rows: list) -> 
         last = pd.Timestamp(st["last_end"]) if st["last_end"] else START_UTC
         for i in np.flatnonzero(((ends > last) & (bars.index >= START_UTC)).to_numpy()):
             t0, end = bars.index[i], ends.iloc[i]
-            if st["pending"] is not None:                                   # fill at this bar's open
+            if st["pending"] is not None:
                 side, a = st["pending"]["side"], st["pending"]["atr"]
                 stop = O[i] - side * cfg["stop_atr"] * a if cfg.get("stop_atr") and a else None
                 st["pos"] = {"side": side, "entry": O[i], "entry_time": str(t0), "bars": 0, "stop": stop}
@@ -129,7 +151,7 @@ def process_pair(name: str, bars: pd.DataFrame, ps: dict, closed_rows: list) -> 
                                         "gross_pips": round(gross, 2), "cost_pips": COST[name],
                                         "net_pips": round(gross - COST[name], 2), "exit_reason": reason})
                     st["pos"], closed_now = None, True
-            if st["pos"] is None and not closed_now and not is_weekend(end):  # signal at this bar's close
+            if st["pos"] is None and not closed_now and not is_weekend(end):
                 side = 0
                 if cfg["kind"] == "rev":
                     if np.isfinite(z[i]) and abs(z[i]) >= cfg["z"] and end.hour not in cfg.get("skip_fill_hours", []):
@@ -142,6 +164,76 @@ def process_pair(name: str, bars: pd.DataFrame, ps: dict, closed_rows: list) -> 
     ps["last_close"] = float(C[-1]) if len(C) else None
 
 
+# ------------------------------------------------------------------ Asia breakout (15m)
+def asia_day(pair: str, m15: pd.DataFrame, day: pd.Timestamp) -> tuple[str, dict | None]:
+    """Evaluate one UTC day. Returns (status, trade_row_or_None). Uses only bars of that day."""
+    pip = _pip(pair)
+    asia = m15[(m15.index >= day) & (m15.index < day + pd.Timedelta(hours=7))]
+    t_sig, t_ent = day + pd.Timedelta(hours=7), day + pd.Timedelta(hours=7, minutes=15)
+    if len(asia) < ASIA_MIN_RANGE_BARS or t_sig not in m15.index or t_ent not in m15.index:
+        return "SKIP_DATA", None
+    hi, lo = asia["high"].max(), asia["low"].min()
+    sig_close = m15.at[t_sig, "close"]
+    side = 1 if sig_close > hi else (-1 if sig_close < lo else 0)
+    if side == 0:
+        return "NO_SIGNAL", None
+    path = m15[m15.index >= t_ent].iloc[:ASIA_MAX_BARS]
+    entry = float(path["open"].iloc[0])
+    stop, target = entry - side * ASIA_SL * pip, entry + side * ASIA_TP * pip
+    px = reason = None
+    for t, b in path.iterrows():
+        if (side == 1 and b["open"] <= stop) or (side == -1 and b["open"] >= stop):
+            px, reason = float(b["open"]), "STOP_GAP"
+        else:
+            s_hit = b["low"] <= stop if side == 1 else b["high"] >= stop
+            t_hit = b["high"] >= target if side == 1 else b["low"] <= target
+            if s_hit:
+                px, reason = stop, "STOP" if not t_hit else "STOP_AMBIGUOUS"
+            elif t_hit:
+                px, reason = target, "TARGET"
+        if reason:
+            exit_t, held = t + pd.Timedelta(minutes=15), int(path.index.get_loc(t)) + 1
+            break
+    if reason is None:
+        px, reason = float(path["close"].iloc[-1]), "TIME"
+        exit_t, held = path.index[-1] + pd.Timedelta(minutes=15), len(path)
+    gross = (px - entry) * side / pip
+    return "TRADE", {"pair": pair, "sleeve": ASIA_NAME, "side": "LONG" if side == 1 else "SHORT",
+                     "entry_time_utc": str(t_ent), "exit_time_utc": str(exit_t), "entry": entry, "exit": float(px),
+                     "bars_held": held, "gross_pips": round(gross, 2), "cost_pips": ASIA_COST[pair],
+                     "net_pips": round(gross - ASIA_COST[pair], 2), "exit_reason": reason}
+
+
+def process_asia(now: pd.Timestamp, fetch, closed_rows: list) -> None:
+    spath = OUT / "asia_state.json"
+    st = json.loads(spath.read_text()) if spath.exists() else {}
+    log_path = OUT / "asia_days.csv"
+    day_rows = []
+    # a day is final once its last possible exit bar (15:00-15:15 UTC) has completed
+    last_final = (now - pd.Timedelta(hours=15, minutes=15)).floor("D")
+    for pair in ASIA_PAIRS:
+        done = pd.Timestamp(st[pair]) if pair in st else ASIA_START_DAY - pd.Timedelta(days=1)
+        days = [d for d in pd.date_range(done + pd.Timedelta(days=1), last_final, freq="D") if d.dayofweek < 5]
+        if not days:
+            continue
+        try:
+            m15 = fetch(PAIRS[pair], "15m")
+        except Exception as exc:
+            print(f"[SKIP] {ASIA_NAME} {pair}: {exc}"); continue
+        for d in days:
+            if not (m15.index >= d + pd.Timedelta(hours=15, minutes=15)).any():
+                break                                   # data for this day not published yet -> retry next run
+            status, row = asia_day(pair, m15, d)
+            if row:
+                closed_rows.append(row)
+            day_rows.append({"day": str(d.date()), "pair": pair, "status": status})
+            st[pair] = str(d)
+    if day_rows:
+        pd.DataFrame(day_rows).to_csv(log_path, mode="a", header=not log_path.exists(), index=False)
+    spath.write_text(json.dumps(st, indent=2))
+
+
+# ------------------------------------------------------------------ reporting
 def metrics(p: pd.Series) -> dict:
     w, l = p[p > 0], p[p <= 0]
     return {"trades": int(len(p)), "win_rate_%": round(100 * len(w) / len(p), 1) if len(p) else None,
@@ -156,17 +248,21 @@ def write_reports(st: dict) -> None:
     tpath = OUT / "trades.csv"
     T = pd.read_csv(tpath) if tpath.exists() else pd.DataFrame()
     lines = ["# Project Salvation - FX paper trading", "",
-             f"Baseline start: {START_UTC:%Y-%m-%d %H:%M} UTC | updated: {pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M} UTC",
-             "All figures NET of costs (pips). Variants are compared against REVERSAL.", ""]
+             f"Start: {START_UTC:%Y-%m-%d} UTC | updated: {pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M} UTC",
+             "All figures NET of costs (pips).", ""]
     if T.empty:
         lines.append("No closed trades yet.")
     else:
-        rows = [{"sleeve": s, **metrics(T.loc[T["sleeve"] == s, "net_pips"])} for s in SLEEVES if (T["sleeve"] == s).any()]
+        present = [s for s in SLEEVE_ORDER if (T["sleeve"] == s).any()]
+        rows = [{"sleeve": s, **metrics(T.loc[T["sleeve"] == s, "net_pips"])} for s in present]
         E = T[T["sleeve"].isin(list(ENSEMBLE))].copy()
         if len(E):
             E["w"] = E["net_pips"] * E["sleeve"].map(ENSEMBLE)
             rows.append({"sleeve": "BASELINE 50/50 (weighted)", **metrics(E["w"])})
+        T2 = T.assign(net_2x=T["net_pips"] - T["cost_pips"])
         lines += ["## By sleeve", "", pd.DataFrame(rows).to_markdown(index=False), "",
+                  "## Stress test: total net pips at 2x costs", "",
+                  T2.groupby("sleeve")["net_2x"].sum().reindex(present).round(1).to_frame().to_markdown(), "",
                   "## Total net pips by pair", "",
                   T.pivot_table(index="pair", columns="sleeve", values="net_pips", aggfunc="sum")
                    .round(1).to_markdown(), "",
@@ -178,7 +274,7 @@ def write_reports(st: dict) -> None:
                    .round(1).to_markdown()]
     op = []
     for pair, ps in st.items():
-        pip = 0.01 if pair.endswith("JPY") else 0.0001
+        pip = _pip(pair)
         for sname, s in ps.get("sleeves", {}).items():
             p, last = s.get("pos"), ps.get("last_close")
             if p:
@@ -188,11 +284,13 @@ def write_reports(st: dict) -> None:
                            "unrealised_gross_pips": round((last - p["entry"]) * p["side"] / pip, 1) if last else None})
     pd.DataFrame(op, columns=["pair", "sleeve", "side", "entry_time_utc", "entry", "bars_held", "stop",
                               "unrealised_gross_pips"]).to_csv(OUT / "open_positions.csv", index=False)
-    lines += ["", f"## Open positions: {len(op)}"]
+    lines += ["", f"## Open 4h positions: {len(op)}",
+              f"(Asia breakout trades are recorded once each day completes, after 15:15 UTC.)"]
     (OUT / "summary.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-def main(fetch=fetch_h1, now: pd.Timestamp | None = None) -> None:
+# ------------------------------------------------------------------ main
+def main(fetch=fetch_yahoo, now: pd.Timestamp | None = None) -> None:
     now = now or pd.Timestamp.now(tz="UTC")
     OUT.mkdir(parents=True, exist_ok=True)
     spath = OUT / "state.json"
@@ -201,12 +299,13 @@ def main(fetch=fetch_h1, now: pd.Timestamp | None = None) -> None:
     closed: list = []
     for name, ticker in PAIRS.items():
         try:
-            bars = to_h4(fetch(ticker), now)
+            bars = to_h4(fetch(ticker, "1h"), now)
         except Exception as exc:
             print(f"[SKIP] {name}: {exc}"); continue
         if len(bars) < VOL_WIN + MOVE_BARS + TREND_LOOK // 2:
             print(f"[SKIP] {name}: only {len(bars)} completed 4h bars"); continue
         process_pair(name, bars, st.setdefault(name, {"sleeves": {}}), closed)
+    process_asia(now, fetch, closed)
     if closed:
         tpath = OUT / "trades.csv"
         pd.DataFrame(closed).to_csv(tpath, mode="a", header=not tpath.exists(), index=False)
