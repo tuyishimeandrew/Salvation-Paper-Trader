@@ -1,8 +1,8 @@
 name: salvation-paper-trader
 on:
   schedule:
-    - cron: "20 * * * *"      # every hour at :20 UTC (missed runs are caught up automatically)
-  workflow_dispatch: {}       # lets you press "Run workflow" manually
+    - cron: "20 * * * *"
+  workflow_dispatch: {}
 permissions:
   contents: write
 concurrency:
@@ -24,4 +24,5 @@ jobs:
           git config user.email "salvation-bot@users.noreply.github.com"
           git add paper_trading
           git diff --cached --quiet || git commit -m "paper trading update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
           git push
