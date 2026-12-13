@@ -1,4 +1,4 @@
-===== RUN 2026-12-13 02:03 UTC =====
+===== RUN 2026-12-13 16:05 UTC =====
 Verdict counts: no events
 [DATA] requesting 1h Yahoo data for 28 pairs ...
 [DATA] EURUSD  1h rows=4273 last 1h=2026-12-11 22:00 | completed 4h bars=1107 last 4h close=2026-12-12 00:00 C=1.0791
@@ -57,6 +57,6 @@ Verdict counts: no events
          NZDCHF  no new completed 4h bar since last run -> nothing to decide
 [DATA] CADCHF  1h rows=4280 last 1h=2026-12-11 23:00 | completed 4h bars=1107 last 4h close=2026-12-12 00:00 C=0.59935
          CADCHF  no new completed 4h bar since last run -> nothing to decide
-[ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-12)
+[ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-13)
 [RESULT] paper trades closed this run: 0
 
