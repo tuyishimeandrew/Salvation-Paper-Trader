@@ -1,6 +1,6 @@
 # Project Salvation - FX paper trading
 
-Start: 2026-12-07 UTC | updated: 2026-12-16 21:47 UTC
+Start: 2026-12-07 UTC | updated: 2026-12-17 02:30 UTC
 All figures NET of costs (pips). CORE = researched pairs; EXTENDED = added pairs with assumed costs.
 Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.csv
 
@@ -100,5 +100,5 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 |:--------|----------------------:|-----------:|-------------:|------------:|---------:|--------:|
 | 2026-12 |                   166 |     -236.3 |       -236.3 |      -226.3 |   -137.5 |   154.6 |
 
-## Open 4h positions: 38
+## Open 4h positions: 49
 (Asia breakout trades are recorded once each day completes, after 15:15 UTC.)
