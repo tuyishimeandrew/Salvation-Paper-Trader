@@ -9874,3 +9874,182 @@ Verdict counts: HOLD=57, NO_TRADE=102, PAPER_TRADE_CLOSED=6, PAPER_TRADE_OPENED=
   2026-12-18 00:00 CADCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.601 low 0.59943 (range 15.7 pips), 07:00 bar close 0.60051 -> inside range
 [RESULT] paper trades closed this run: 6
 
+===== RUN 2026-12-18 22:51 UTC =====
+Verdict counts: NO_TRADE=78, PAPER_TRADE_CLOSED=62, PAPER_TRADE_OPENED=5
+[DATA] requesting 1h Yahoo data for 28 pairs ...
+[DATA] EURUSD  1h rows=4210 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.06872
+  2026-12-18 20:00 EURUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.06826 H=1.06952 L=1.06781 C=1.06872
+  2026-12-18 20:00 EURUSD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.06872 after 28 bars | gross +100.3 | cost 0.8 | NET +99.5 pips | saw O=1.06826 H=1.06952 L=1.06781 C=1.06872
+  2026-12-18 20:00 EURUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.06826 H=1.06952 L=1.06781 C=1.06872
+  2026-12-18 20:00 EURUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.06826 H=1.06952 L=1.06781 C=1.06872
+  2026-12-18 20:00 EURUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.06826 H=1.06952 L=1.06781 C=1.06872
+[DATA] GBPUSD  1h rows=4211 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.27861
+  2026-12-18 20:00 GBPUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.27781 H=1.27884 L=1.27678 C=1.27861
+  2026-12-18 20:00 GBPUSD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.27861 after 28 bars | gross +130.6 | cost 1.1 | NET +129.5 pips | saw O=1.27781 H=1.27884 L=1.27678 C=1.27861
+  2026-12-18 20:00 GBPUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.27781 H=1.27884 L=1.27678 C=1.27861
+  2026-12-18 20:00 GBPUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.27781 H=1.27884 L=1.27678 C=1.27861
+  2026-12-18 20:00 GBPUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.27781 H=1.27884 L=1.27678 C=1.27861
+[DATA] AUDUSD  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.64733
+  2026-12-18 20:00 AUDUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.64683 H=0.64779 L=0.64662 C=0.64733
+  2026-12-18 20:00 AUDUSD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.64733 after 28 bars | gross +41.8 | cost 1.1 | NET +40.7 pips | saw O=0.64683 H=0.64779 L=0.64662 C=0.64733
+  2026-12-18 20:00 AUDUSD  REV_Z2               PAPER_TRADE_CLOSED     WEEKEND at 0.64733 after 3 bars | gross -0.4 | cost 1.1 | NET -1.5 pips | saw O=0.64683 H=0.64779 L=0.64662 C=0.64733
+  2026-12-18 20:00 AUDUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.64683 H=0.64779 L=0.64662 C=0.64733
+  2026-12-18 20:00 AUDUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.64683 H=0.64779 L=0.64662 C=0.64733
+[DATA] NZDUSD  1h rows=4214 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.53631
+  2026-12-18 20:00 NZDUSD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 0.53631 after 3 bars | gross -9.2 | cost 1.4 | NET -10.6 pips | saw O=0.53545 H=0.53651 L=0.53527 C=0.53631
+  2026-12-18 20:00 NZDUSD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.53631 after 28 bars | gross +13.3 | cost 1.4 | NET +11.9 pips | saw O=0.53545 H=0.53651 L=0.53527 C=0.53631
+  2026-12-18 20:00 NZDUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.53545 H=0.53651 L=0.53527 C=0.53631
+  2026-12-18 20:00 NZDUSD  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 0.53631 after 3 bars | gross -9.2 | cost 1.4 | NET -10.6 pips | saw O=0.53545 H=0.53651 L=0.53527 C=0.53631
+  2026-12-18 20:00 NZDUSD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 0.53631 after 3 bars | gross -9.2 | cost 1.4 | NET -10.6 pips | saw O=0.53545 H=0.53651 L=0.53527 C=0.53631
+[DATA] USDJPY  1h rows=4187 last 1h=2026-12-18 21:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=161.665
+  2026-12-18 20:00 USDJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=161.685 H=161.725 L=161.559 C=161.665
+  2026-12-18 20:00 USDJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 161.665 after 28 bars | gross +26.3 | cost 0.9 | NET +25.4 pips | saw O=161.685 H=161.725 L=161.559 C=161.665
+  2026-12-18 20:00 USDJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=161.685 H=161.725 L=161.559 C=161.665
+  2026-12-18 20:00 USDJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=161.685 H=161.725 L=161.559 C=161.665
+  2026-12-18 20:00 USDJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=161.685 H=161.725 L=161.559 C=161.665
+[DATA] USDCHF  1h rows=4190 last 1h=2026-12-18 21:00 | completed 4h bars=1089 last 4h close=2026-12-18 20:00 C=0.86809
+  2026-12-18 20:00 USDCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.86909 H=0.86955 L=0.86785 C=0.86809
+  2026-12-18 20:00 USDCHF  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.86809 after 28 bars | gross +47.6 | cost 1.3 | NET +46.3 pips | saw O=0.86909 H=0.86955 L=0.86785 C=0.86809
+  2026-12-18 20:00 USDCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.86909 H=0.86955 L=0.86785 C=0.86809
+  2026-12-18 20:00 USDCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.86909 H=0.86955 L=0.86785 C=0.86809
+  2026-12-18 20:00 USDCHF  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 0.86809 after 3 bars | gross +26.6 | cost 1.3 | NET +25.3 pips | saw O=0.86909 H=0.86955 L=0.86785 C=0.86809
+[DATA] USDCAD  1h rows=4216 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.44195
+  2026-12-18 20:00 USDCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.44289 H=1.44318 L=1.4407 C=1.44195
+  2026-12-18 20:00 USDCAD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.44195 after 28 bars | gross +36.9 | cost 1.3 | NET +35.6 pips | saw O=1.44289 H=1.44318 L=1.4407 C=1.44195
+  2026-12-18 20:00 USDCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.44289 H=1.44318 L=1.4407 C=1.44195
+  2026-12-18 20:00 USDCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.44289 H=1.44318 L=1.4407 C=1.44195
+  2026-12-18 20:00 USDCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.44289 H=1.44318 L=1.4407 C=1.44195
+[DATA] EURGBP  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.8357
+  2026-12-18 16:00 EURGBP  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 0.83572
+  2026-12-18 20:00 EURGBP  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 0.8357 after 1 bars | gross -0.2 | cost 1.2 | NET -1.4 pips | saw O=0.83572 H=0.83641 L=0.83545 C=0.8357
+  2026-12-18 20:00 EURGBP  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.8357 after 28 bars | gross -7.5 | cost 1.2 | NET -8.7 pips | saw O=0.83572 H=0.83641 L=0.83545 C=0.8357
+  2026-12-18 16:00 EURGBP  REV_Z2               PAPER_TRADE_OPENED     LONG at bar open 0.83572
+  2026-12-18 20:00 EURGBP  REV_Z2               PAPER_TRADE_CLOSED     WEEKEND at 0.8357 after 1 bars | gross -0.2 | cost 1.2 | NET -1.4 pips | saw O=0.83572 H=0.83641 L=0.83545 C=0.8357
+  2026-12-18 16:00 EURGBP  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 0.83572, stop 0.83205
+  2026-12-18 20:00 EURGBP  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 0.8357 after 1 bars | gross -0.2 | cost 1.2 | NET -1.4 pips | saw O=0.83572 H=0.83641 L=0.83545 C=0.8357
+  2026-12-18 16:00 EURGBP  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 0.83572
+  2026-12-18 20:00 EURGBP  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 0.8357 after 1 bars | gross -0.2 | cost 1.2 | NET -1.4 pips | saw O=0.83572 H=0.83641 L=0.83545 C=0.8357
+[DATA] EURJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=172.747
+  2026-12-18 20:00 EURJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=172.647 H=172.864 L=172.606 C=172.747
+  2026-12-18 20:00 EURJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 172.747 after 28 bars | gross +133.6 | cost 1.4 | NET +132.2 pips | saw O=172.647 H=172.864 L=172.606 C=172.747
+  2026-12-18 20:00 EURJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=172.647 H=172.864 L=172.606 C=172.747
+  2026-12-18 20:00 EURJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=172.647 H=172.864 L=172.606 C=172.747
+  2026-12-18 20:00 EURJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=172.647 H=172.864 L=172.606 C=172.747
+[DATA] GBPJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=206.7
+  2026-12-18 20:00 GBPJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=206.578 H=206.726 L=206.443 C=206.7
+  2026-12-18 20:00 GBPJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 206.7 after 28 bars | gross -178.5 | cost 2.2 | NET -180.7 pips | saw O=206.578 H=206.726 L=206.443 C=206.7
+  2026-12-18 20:00 GBPJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=206.578 H=206.726 L=206.443 C=206.7
+  2026-12-18 20:00 GBPJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=206.578 H=206.726 L=206.443 C=206.7
+  2026-12-18 20:00 GBPJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=206.578 H=206.726 L=206.443 C=206.7
+[DATA] AUDJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=104.621
+  2026-12-18 20:00 AUDJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=104.554 H=104.695 L=104.512 C=104.621
+  2026-12-18 20:00 AUDJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 104.621 after 28 bars | gross +49.9 | cost 1.6 | NET +48.3 pips | saw O=104.554 H=104.695 L=104.512 C=104.621
+  2026-12-18 20:00 AUDJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=104.554 H=104.695 L=104.512 C=104.621
+  2026-12-18 20:00 AUDJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=104.554 H=104.695 L=104.512 C=104.621
+  2026-12-18 20:00 AUDJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=104.554 H=104.695 L=104.512 C=104.621
+[DATA] EURCHF  1h rows=4210 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.92757
+  2026-12-18 20:00 EURCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.92802 H=0.9287 L=0.9269 C=0.92757
+  2026-12-18 20:00 EURCHF  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.92757 after 28 bars | gross -35.5 | cost 1.6 | NET -37.1 pips | saw O=0.92802 H=0.9287 L=0.9269 C=0.92757
+  2026-12-18 20:00 EURCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.92802 H=0.9287 L=0.9269 C=0.92757
+  2026-12-18 20:00 EURCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.92802 H=0.9287 L=0.9269 C=0.92757
+  2026-12-18 20:00 EURCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.92802 H=0.9287 L=0.9269 C=0.92757
+[DATA] CADJPY  1h rows=4208 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=112.115
+  2026-12-18 20:00 CADJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=112.052 H=112.194 L=112.005 C=112.115
+  2026-12-18 20:00 CADJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 112.115 after 28 bars | gross -10.6 | cost 2.0 | NET -12.6 pips | saw O=112.052 H=112.194 L=112.005 C=112.115
+  2026-12-18 20:00 CADJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=112.052 H=112.194 L=112.005 C=112.115
+  2026-12-18 20:00 CADJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=112.052 H=112.194 L=112.005 C=112.115
+  2026-12-18 20:00 CADJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=112.052 H=112.194 L=112.005 C=112.115
+[DATA] CHFJPY  1h rows=4207 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=186.223
+  2026-12-18 20:00 CHFJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=186.025 H=186.227 L=185.961 C=186.223
+  2026-12-18 20:00 CHFJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 186.223 after 28 bars | gross +71.3 | cost 2.4 | NET +68.9 pips | saw O=186.025 H=186.227 L=185.961 C=186.223
+  2026-12-18 20:00 CHFJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=186.025 H=186.227 L=185.961 C=186.223
+  2026-12-18 20:00 CHFJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=186.025 H=186.227 L=185.961 C=186.223
+  2026-12-18 20:00 CHFJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=186.025 H=186.227 L=185.961 C=186.223
+[DATA] NZDJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=86.673
+  2026-12-18 20:00 NZDJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=86.527 H=86.704 L=86.514 C=86.673
+  2026-12-18 20:00 NZDJPY  TREND                PAPER_TRADE_CLOSED     WEEKEND at 86.673 after 28 bars | gross +7.1 | cost 2.2 | NET +4.9 pips | saw O=86.527 H=86.704 L=86.514 C=86.673
+  2026-12-18 20:00 NZDJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=86.527 H=86.704 L=86.514 C=86.673
+  2026-12-18 20:00 NZDJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=86.527 H=86.704 L=86.514 C=86.673
+  2026-12-18 20:00 NZDJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=86.527 H=86.704 L=86.514 C=86.673
+[DATA] EURAUD  1h rows=4210 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.65107
+  2026-12-18 20:00 EURAUD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 1.65107 after 3 bars | gross -56.2 | cost 2.2 | NET -58.4 pips | saw O=1.65127 H=1.6523 L=1.64966 C=1.65107
+  2026-12-18 20:00 EURAUD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.65107 after 28 bars | gross -48.6 | cost 2.2 | NET -50.8 pips | saw O=1.65127 H=1.6523 L=1.64966 C=1.65107
+  2026-12-18 20:00 EURAUD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.65127 H=1.6523 L=1.64966 C=1.65107
+  2026-12-18 20:00 EURAUD  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 1.65107 after 3 bars | gross -56.2 | cost 2.2 | NET -58.4 pips | saw O=1.65127 H=1.6523 L=1.64966 C=1.65107
+  2026-12-18 20:00 EURAUD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 1.65107 after 3 bars | gross -56.2 | cost 2.2 | NET -58.4 pips | saw O=1.65127 H=1.6523 L=1.64966 C=1.65107
+[DATA] EURCAD  1h rows=4212 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.54068
+  2026-12-18 20:00 EURCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.54067 H=1.54156 L=1.53866 C=1.54068
+  2026-12-18 20:00 EURCAD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.54068 after 28 bars | gross +104.4 | cost 2.2 | NET +102.2 pips | saw O=1.54067 H=1.54156 L=1.53866 C=1.54068
+  2026-12-18 20:00 EURCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.54067 H=1.54156 L=1.53866 C=1.54068
+  2026-12-18 20:00 EURCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.54067 H=1.54156 L=1.53866 C=1.54068
+  2026-12-18 20:00 EURCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.54067 H=1.54156 L=1.53866 C=1.54068
+[DATA] EURNZD  1h rows=4212 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.9928
+  2026-12-18 20:00 EURNZD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 1.9928 after 3 bars | gross -96.6 | cost 3.0 | NET -99.6 pips | saw O=1.99498 H=1.99539 L=1.99165 C=1.9928
+  2026-12-18 20:00 EURNZD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.9928 after 28 bars | gross +136.5 | cost 3.0 | NET +133.5 pips | saw O=1.99498 H=1.99539 L=1.99165 C=1.9928
+  2026-12-18 16:00 EURNZD  REV_Z2               PAPER_TRADE_OPENED     LONG at bar open 1.99498
+  2026-12-18 20:00 EURNZD  REV_Z2               PAPER_TRADE_CLOSED     WEEKEND at 1.9928 after 1 bars | gross -21.8 | cost 3.0 | NET -24.8 pips | saw O=1.99498 H=1.99539 L=1.99165 C=1.9928
+  2026-12-18 20:00 EURNZD  REV_SMART            PAPER_TRADE_CLOSED     STOP at 1.99199 after 3 bars | gross -104.7 | cost 3.0 | NET -107.7 pips | saw O=1.99498 H=1.99539 L=1.99165 C=1.9928
+  2026-12-18 20:00 EURNZD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 1.9928 after 3 bars | gross -96.6 | cost 3.0 | NET -99.6 pips | saw O=1.99498 H=1.99539 L=1.99165 C=1.9928
+[DATA] GBPCHF  1h rows=4212 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.10981
+  2026-12-18 20:00 GBPCHF  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 1.10981 after 3 bars | gross +29.6 | cost 2.6 | NET +27.0 pips | saw O=1.11036 H=1.11067 L=1.10902 C=1.10981
+  2026-12-18 20:00 GBPCHF  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.10981 after 28 bars | gross -52.8 | cost 2.6 | NET -55.4 pips | saw O=1.11036 H=1.11067 L=1.10902 C=1.10981
+  2026-12-18 20:00 GBPCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.11036 H=1.11067 L=1.10902 C=1.10981
+  2026-12-18 20:00 GBPCHF  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 1.10981 after 3 bars | gross +29.6 | cost 2.6 | NET +27.0 pips | saw O=1.11036 H=1.11067 L=1.10902 C=1.10981
+  2026-12-18 20:00 GBPCHF  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 1.10981 after 3 bars | gross +29.6 | cost 2.6 | NET +27.0 pips | saw O=1.11036 H=1.11067 L=1.10902 C=1.10981
+[DATA] GBPAUD  1h rows=4214 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.97554
+  2026-12-18 20:00 GBPAUD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 1.97554 after 3 bars | gross -4.5 | cost 2.8 | NET -7.3 pips | saw O=1.97573 H=1.97663 L=1.97372 C=1.97554
+  2026-12-18 20:00 GBPAUD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.97554 after 28 bars | gross -75.9 | cost 2.8 | NET -78.7 pips | saw O=1.97573 H=1.97663 L=1.97372 C=1.97554
+  2026-12-18 20:00 GBPAUD  REV_Z2               PAPER_TRADE_CLOSED     WEEKEND at 1.97554 after 3 bars | gross -4.5 | cost 2.8 | NET -7.3 pips | saw O=1.97573 H=1.97663 L=1.97372 C=1.97554
+  2026-12-18 20:00 GBPAUD  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 1.97554 after 3 bars | gross -4.5 | cost 2.8 | NET -7.3 pips | saw O=1.97573 H=1.97663 L=1.97372 C=1.97554
+  2026-12-18 20:00 GBPAUD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 1.97554 after 3 bars | gross -4.5 | cost 2.8 | NET -7.3 pips | saw O=1.97573 H=1.97663 L=1.97372 C=1.97554
+[DATA] GBPCAD  1h rows=4214 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.84355
+  2026-12-18 20:00 GBPCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.84342 H=1.84428 L=1.84111 C=1.84355
+  2026-12-18 20:00 GBPCAD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.84355 after 28 bars | gross +140.5 | cost 2.8 | NET +137.7 pips | saw O=1.84342 H=1.84428 L=1.84111 C=1.84355
+  2026-12-18 20:00 GBPCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.84342 H=1.84428 L=1.84111 C=1.84355
+  2026-12-18 20:00 GBPCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.84342 H=1.84428 L=1.84111 C=1.84355
+  2026-12-18 20:00 GBPCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.84342 H=1.84428 L=1.84111 C=1.84355
+[DATA] GBPNZD  1h rows=4214 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=2.38445
+  2026-12-18 20:00 GBPNZD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 2.38445 after 3 bars | gross -41.3 | cost 3.6 | NET -44.9 pips | saw O=2.38719 H=2.38774 L=2.38127 C=2.38445
+  2026-12-18 20:00 GBPNZD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 2.38445 after 28 bars | gross -185.4 | cost 3.6 | NET -189.0 pips | saw O=2.38719 H=2.38774 L=2.38127 C=2.38445
+  2026-12-18 20:00 GBPNZD  REV_Z2               PAPER_TRADE_CLOSED     WEEKEND at 2.38445 after 3 bars | gross -41.3 | cost 3.6 | NET -44.9 pips | saw O=2.38719 H=2.38774 L=2.38127 C=2.38445
+  2026-12-18 20:00 GBPNZD  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 2.38445 after 3 bars | gross -41.3 | cost 3.6 | NET -44.9 pips | saw O=2.38719 H=2.38774 L=2.38127 C=2.38445
+  2026-12-18 20:00 GBPNZD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 2.38445 after 3 bars | gross -41.3 | cost 3.6 | NET -44.9 pips | saw O=2.38719 H=2.38774 L=2.38127 C=2.38445
+[DATA] AUDNZD  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=1.20692
+  2026-12-18 20:00 AUDNZD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.20819 H=1.20823 L=1.2061 C=1.20692
+  2026-12-18 20:00 AUDNZD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 1.20692 after 28 bars | gross +47.6 | cost 2.2 | NET +45.4 pips | saw O=1.20819 H=1.20823 L=1.2061 C=1.20692
+  2026-12-18 20:00 AUDNZD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.20819 H=1.20823 L=1.2061 C=1.20692
+  2026-12-18 20:00 AUDNZD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.20819 H=1.20823 L=1.2061 C=1.20692
+  2026-12-18 20:00 AUDNZD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.20819 H=1.20823 L=1.2061 C=1.20692
+[DATA] AUDCAD  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.93309
+  2026-12-18 20:00 AUDCAD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 0.93309 after 2 bars | gross +9.5 | cost 2.0 | NET +7.5 pips | saw O=0.93299 H=0.93369 L=0.93171 C=0.93309
+  2026-12-18 20:00 AUDCAD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.93309 after 28 bars | gross +35.4 | cost 2.0 | NET +33.4 pips | saw O=0.93299 H=0.93369 L=0.93171 C=0.93309
+  2026-12-18 20:00 AUDCAD  REV_Z2               PAPER_TRADE_CLOSED     WEEKEND at 0.93309 after 3 bars | gross +5.4 | cost 2.0 | NET +3.4 pips | saw O=0.93299 H=0.93369 L=0.93171 C=0.93309
+  2026-12-18 20:00 AUDCAD  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 0.93309 after 2 bars | gross +9.5 | cost 2.0 | NET +7.5 pips | saw O=0.93299 H=0.93369 L=0.93171 C=0.93309
+  2026-12-18 20:00 AUDCAD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 0.93309 after 3 bars | gross +5.4 | cost 2.0 | NET +3.4 pips | saw O=0.93299 H=0.93369 L=0.93171 C=0.93309
+[DATA] AUDCHF  1h rows=4211 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.56178
+  2026-12-18 20:00 AUDCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.56196 H=0.5625 L=0.56093 C=0.56178
+  2026-12-18 20:00 AUDCHF  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.56178 after 28 bars | gross -4.6 | cost 2.0 | NET -6.6 pips | saw O=0.56196 H=0.5625 L=0.56093 C=0.56178
+  2026-12-18 20:00 AUDCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.56196 H=0.5625 L=0.56093 C=0.56178
+  2026-12-18 20:00 AUDCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.56196 H=0.5625 L=0.56093 C=0.56178
+  2026-12-18 20:00 AUDCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.56196 H=0.5625 L=0.56093 C=0.56178
+[DATA] NZDCAD  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.77301
+  2026-12-18 20:00 NZDCAD  REVERSAL             PAPER_TRADE_CLOSED     WEEKEND at 0.77301 after 3 bars | gross -6.9 | cost 2.6 | NET -9.5 pips | saw O=0.77215 H=0.77321 L=0.77198 C=0.77301
+  2026-12-18 20:00 NZDCAD  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.77301 after 28 bars | gross -1.1 | cost 2.6 | NET -3.7 pips | saw O=0.77215 H=0.77321 L=0.77198 C=0.77301
+  2026-12-18 20:00 NZDCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.77215 H=0.77321 L=0.77198 C=0.77301
+  2026-12-18 20:00 NZDCAD  REV_SMART            PAPER_TRADE_CLOSED     WEEKEND at 0.77301 after 3 bars | gross -6.9 | cost 2.6 | NET -9.5 pips | saw O=0.77215 H=0.77321 L=0.77198 C=0.77301
+  2026-12-18 20:00 NZDCAD  REV_NOROLL           PAPER_TRADE_CLOSED     WEEKEND at 0.77301 after 3 bars | gross -6.9 | cost 2.6 | NET -9.5 pips | saw O=0.77215 H=0.77321 L=0.77198 C=0.77301
+[DATA] NZDCHF  1h rows=4211 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.46538
+  2026-12-18 20:00 NZDCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.46505 H=0.46583 L=0.46495 C=0.46538
+  2026-12-18 20:00 NZDCHF  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.46538 after 28 bars | gross +14.4 | cost 2.6 | NET +11.8 pips | saw O=0.46505 H=0.46583 L=0.46495 C=0.46538
+  2026-12-18 20:00 NZDCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.46505 H=0.46583 L=0.46495 C=0.46538
+  2026-12-18 20:00 NZDCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.46505 H=0.46583 L=0.46495 C=0.46538
+  2026-12-18 20:00 NZDCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.46505 H=0.46583 L=0.46495 C=0.46538
+[DATA] CADCHF  1h rows=4215 last 1h=2026-12-18 22:00 | completed 4h bars=1088 last 4h close=2026-12-18 20:00 C=0.60198
+  2026-12-18 20:00 CADCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.60229 H=0.60305 L=0.6013 C=0.60198
+  2026-12-18 20:00 CADCHF  TREND                PAPER_TRADE_CLOSED     WEEKEND at 0.60198 after 28 bars | gross +17.7 | cost 2.4 | NET +15.3 pips | saw O=0.60229 H=0.60305 L=0.6013 C=0.60198
+  2026-12-18 20:00 CADCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.60229 H=0.60305 L=0.6013 C=0.60198
+  2026-12-18 20:00 CADCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.60229 H=0.60305 L=0.6013 C=0.60198
+  2026-12-18 20:00 CADCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.60229 H=0.60305 L=0.6013 C=0.60198
+[ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-18)
+[RESULT] paper trades closed this run: 62
+
