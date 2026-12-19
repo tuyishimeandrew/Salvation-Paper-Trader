@@ -1,174 +1,62 @@
-===== RUN 2026-12-19 02:16 UTC =====
-Verdict counts: NO_TRADE=140
+===== RUN 2026-12-19 08:00 UTC =====
+Verdict counts: no events
 [DATA] requesting 1h Yahoo data for 28 pairs ...
-[DATA] EURUSD  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.06712
-  2026-12-19 00:00 EURUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.06883 H=1.06883 L=1.06667 C=1.06712
-  2026-12-19 00:00 EURUSD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.06883 H=1.06883 L=1.06667 C=1.06712
-  2026-12-19 00:00 EURUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.06883 H=1.06883 L=1.06667 C=1.06712
-  2026-12-19 00:00 EURUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.06883 H=1.06883 L=1.06667 C=1.06712
-  2026-12-19 00:00 EURUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.06883 H=1.06883 L=1.06667 C=1.06712
-[DATA] GBPUSD  1h rows=4274 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.27701
-  2026-12-19 00:00 GBPUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.27863 H=1.27863 L=1.27641 C=1.27701
-  2026-12-19 00:00 GBPUSD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.27863 H=1.27863 L=1.27641 C=1.27701
-  2026-12-19 00:00 GBPUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.27863 H=1.27863 L=1.27641 C=1.27701
-  2026-12-19 00:00 GBPUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.27863 H=1.27863 L=1.27641 C=1.27701
-  2026-12-19 00:00 GBPUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.27863 H=1.27863 L=1.27641 C=1.27701
-[DATA] AUDUSD  1h rows=4277 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.64625
-  2026-12-19 00:00 AUDUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.64737 H=0.64746 L=0.64625 C=0.64625
-  2026-12-19 00:00 AUDUSD  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.64737 H=0.64746 L=0.64625 C=0.64625
-  2026-12-19 00:00 AUDUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.64737 H=0.64746 L=0.64625 C=0.64625
-  2026-12-19 00:00 AUDUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.64737 H=0.64746 L=0.64625 C=0.64625
-  2026-12-19 00:00 AUDUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.64737 H=0.64746 L=0.64625 C=0.64625
-[DATA] NZDUSD  1h rows=4278 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.53553
-  2026-12-19 00:00 NZDUSD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.53634 H=0.53642 L=0.53545 C=0.53553
-  2026-12-19 00:00 NZDUSD  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.53634 H=0.53642 L=0.53545 C=0.53553
-  2026-12-19 00:00 NZDUSD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.53634 H=0.53642 L=0.53545 C=0.53553
-  2026-12-19 00:00 NZDUSD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.53634 H=0.53642 L=0.53545 C=0.53553
-  2026-12-19 00:00 NZDUSD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.53634 H=0.53642 L=0.53545 C=0.53553
-[DATA] USDJPY  1h rows=4249 last 1h=2026-12-18 21:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=161.779
-  2026-12-19 00:00 USDJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=161.665 H=161.874 L=161.664 C=161.779
-  2026-12-19 00:00 USDJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=161.665 H=161.874 L=161.664 C=161.779
-  2026-12-19 00:00 USDJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=161.665 H=161.874 L=161.664 C=161.779
-  2026-12-19 00:00 USDJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=161.665 H=161.874 L=161.664 C=161.779
-  2026-12-19 00:00 USDJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=161.665 H=161.874 L=161.664 C=161.779
-[DATA] USDCHF  1h rows=4254 last 1h=2026-12-18 21:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.86928
-  2026-12-19 00:00 USDCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.8681 H=0.86953 L=0.86799 C=0.86928
-  2026-12-19 00:00 USDCHF  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.8681 H=0.86953 L=0.86799 C=0.86928
-  2026-12-19 00:00 USDCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.8681 H=0.86953 L=0.86799 C=0.86928
-  2026-12-19 00:00 USDCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.8681 H=0.86953 L=0.86799 C=0.86928
-  2026-12-19 00:00 USDCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.8681 H=0.86953 L=0.86799 C=0.86928
-[DATA] USDCAD  1h rows=4282 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.4423
-  2026-12-19 00:00 USDCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.44199 H=1.44283 L=1.441 C=1.4423
-  2026-12-19 00:00 USDCAD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.44199 H=1.44283 L=1.441 C=1.4423
-  2026-12-19 00:00 USDCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.44199 H=1.44283 L=1.441 C=1.4423
-  2026-12-19 00:00 USDCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.44199 H=1.44283 L=1.441 C=1.4423
-  2026-12-19 00:00 USDCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.44199 H=1.44283 L=1.441 C=1.4423
-[DATA] EURGBP  1h rows=4276 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.83515
-  2026-12-19 00:00 EURGBP  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.8357 H=0.83574 L=0.83481 C=0.83515
-  2026-12-19 00:00 EURGBP  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.8357 H=0.83574 L=0.83481 C=0.83515
-  2026-12-19 00:00 EURGBP  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.8357 H=0.83574 L=0.83481 C=0.83515
-  2026-12-19 00:00 EURGBP  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.8357 H=0.83574 L=0.83481 C=0.83515
-  2026-12-19 00:00 EURGBP  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.8357 H=0.83574 L=0.83481 C=0.83515
-[DATA] EURJPY  1h rows=4272 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=172.574
-  2026-12-19 00:00 EURJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=172.746 H=172.773 L=172.305 C=172.574
-  2026-12-19 00:00 EURJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=172.746 H=172.773 L=172.305 C=172.574
-  2026-12-19 00:00 EURJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=172.746 H=172.773 L=172.305 C=172.574
-  2026-12-19 00:00 EURJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=172.746 H=172.773 L=172.305 C=172.574
-  2026-12-19 00:00 EURJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=172.746 H=172.773 L=172.305 C=172.574
-[DATA] GBPJPY  1h rows=4272 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=206.629
-  2026-12-19 00:00 GBPJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=206.699 H=206.743 L=206.408 C=206.629
-  2026-12-19 00:00 GBPJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=206.699 H=206.743 L=206.408 C=206.629
-  2026-12-19 00:00 GBPJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=206.699 H=206.743 L=206.408 C=206.629
-  2026-12-19 00:00 GBPJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=206.699 H=206.743 L=206.408 C=206.629
-  2026-12-19 00:00 GBPJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=206.699 H=206.743 L=206.408 C=206.629
-[DATA] AUDJPY  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=104.521
-  2026-12-19 00:00 AUDJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=104.62 H=104.656 L=104.409 C=104.521
-  2026-12-19 00:00 AUDJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=104.62 H=104.656 L=104.409 C=104.521
-  2026-12-19 00:00 AUDJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=104.62 H=104.656 L=104.409 C=104.521
-  2026-12-19 00:00 AUDJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=104.62 H=104.656 L=104.409 C=104.521
-  2026-12-19 00:00 AUDJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=104.62 H=104.656 L=104.409 C=104.521
-[DATA] EURCHF  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.92674
-  2026-12-19 00:00 EURCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.92758 H=0.9276 L=0.9263 C=0.92674
-  2026-12-19 00:00 EURCHF  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.92758 H=0.9276 L=0.9263 C=0.92674
-  2026-12-19 00:00 EURCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.92758 H=0.9276 L=0.9263 C=0.92674
-  2026-12-19 00:00 EURCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.92758 H=0.9276 L=0.9263 C=0.92674
-  2026-12-19 00:00 EURCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.92758 H=0.9276 L=0.9263 C=0.92674
-[DATA] CADJPY  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=112.148
-  2026-12-19 00:00 CADJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=112.115 H=112.255 L=112.084 C=112.148
-  2026-12-19 00:00 CADJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=112.115 H=112.255 L=112.084 C=112.148
-  2026-12-19 00:00 CADJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=112.115 H=112.255 L=112.084 C=112.148
-  2026-12-19 00:00 CADJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=112.115 H=112.255 L=112.084 C=112.148
-  2026-12-19 00:00 CADJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=112.115 H=112.255 L=112.084 C=112.148
-[DATA] CHFJPY  1h rows=4272 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=186.116
-  2026-12-19 00:00 CHFJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=186.223 H=186.271 L=185.943 C=186.116
-  2026-12-19 00:00 CHFJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=186.223 H=186.271 L=185.943 C=186.116
-  2026-12-19 00:00 CHFJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=186.223 H=186.271 L=185.943 C=186.116
-  2026-12-19 00:00 CHFJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=186.223 H=186.271 L=185.943 C=186.116
-  2026-12-19 00:00 CHFJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=186.223 H=186.271 L=185.943 C=186.116
-[DATA] NZDJPY  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=86.619
-  2026-12-19 00:00 NZDJPY  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=86.67 H=86.708 L=86.504 C=86.619
-  2026-12-19 00:00 NZDJPY  TREND                NO_TRADE               weekend window (no new entries) | saw O=86.67 H=86.708 L=86.504 C=86.619
-  2026-12-19 00:00 NZDJPY  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=86.67 H=86.708 L=86.504 C=86.619
-  2026-12-19 00:00 NZDJPY  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=86.67 H=86.708 L=86.504 C=86.619
-  2026-12-19 00:00 NZDJPY  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=86.67 H=86.708 L=86.504 C=86.619
-[DATA] EURAUD  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.65053
-  2026-12-19 00:00 EURAUD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.65107 H=1.65129 L=1.64968 C=1.65053
-  2026-12-19 00:00 EURAUD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.65107 H=1.65129 L=1.64968 C=1.65053
-  2026-12-19 00:00 EURAUD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.65107 H=1.65129 L=1.64968 C=1.65053
-  2026-12-19 00:00 EURAUD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.65107 H=1.65129 L=1.64968 C=1.65053
-  2026-12-19 00:00 EURAUD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.65107 H=1.65129 L=1.64968 C=1.65053
-[DATA] EURCAD  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.53798
-  2026-12-19 00:00 EURCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.54072 H=1.54073 L=1.53705 C=1.53798
-  2026-12-19 00:00 EURCAD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.54072 H=1.54073 L=1.53705 C=1.53798
-  2026-12-19 00:00 EURCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.54072 H=1.54073 L=1.53705 C=1.53798
-  2026-12-19 00:00 EURCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.54072 H=1.54073 L=1.53705 C=1.53798
-  2026-12-19 00:00 EURCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.54072 H=1.54073 L=1.53705 C=1.53798
-[DATA] EURNZD  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.99175
-  2026-12-19 00:00 EURNZD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.9926 H=1.9935 L=1.98983 C=1.99175
-  2026-12-19 00:00 EURNZD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.9926 H=1.9935 L=1.98983 C=1.99175
-  2026-12-19 00:00 EURNZD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.9926 H=1.9935 L=1.98983 C=1.99175
-  2026-12-19 00:00 EURNZD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.9926 H=1.9935 L=1.98983 C=1.99175
-  2026-12-19 00:00 EURNZD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.9926 H=1.9935 L=1.98983 C=1.99175
-[DATA] GBPCHF  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.10973
-  2026-12-19 00:00 GBPCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.10989 H=1.11032 L=1.10886 C=1.10973
-  2026-12-19 00:00 GBPCHF  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.10989 H=1.11032 L=1.10886 C=1.10973
-  2026-12-19 00:00 GBPCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.10989 H=1.11032 L=1.10886 C=1.10973
-  2026-12-19 00:00 GBPCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.10989 H=1.11032 L=1.10886 C=1.10973
-  2026-12-19 00:00 GBPCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.10989 H=1.11032 L=1.10886 C=1.10973
-[DATA] GBPAUD  1h rows=4278 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.97681
-  2026-12-19 00:00 GBPAUD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.97553 H=1.97681 L=1.97431 C=1.97681
-  2026-12-19 00:00 GBPAUD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.97553 H=1.97681 L=1.97431 C=1.97681
-  2026-12-19 00:00 GBPAUD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.97553 H=1.97681 L=1.97431 C=1.97681
-  2026-12-19 00:00 GBPAUD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.97553 H=1.97681 L=1.97431 C=1.97681
-  2026-12-19 00:00 GBPAUD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.97553 H=1.97681 L=1.97431 C=1.97681
-[DATA] GBPCAD  1h rows=4278 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.84185
-  2026-12-19 00:00 GBPCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.84344 H=1.84354 L=1.83997 C=1.84185
-  2026-12-19 00:00 GBPCAD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.84344 H=1.84354 L=1.83997 C=1.84185
-  2026-12-19 00:00 GBPCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.84344 H=1.84354 L=1.83997 C=1.84185
-  2026-12-19 00:00 GBPCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.84344 H=1.84354 L=1.83997 C=1.84185
-  2026-12-19 00:00 GBPCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.84344 H=1.84354 L=1.83997 C=1.84185
-[DATA] GBPNZD  1h rows=4277 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=2.38491
-  2026-12-19 00:00 GBPNZD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=2.38447 H=2.38632 L=2.38143 C=2.38491
-  2026-12-19 00:00 GBPNZD  TREND                NO_TRADE               weekend window (no new entries) | saw O=2.38447 H=2.38632 L=2.38143 C=2.38491
-  2026-12-19 00:00 GBPNZD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=2.38447 H=2.38632 L=2.38143 C=2.38491
-  2026-12-19 00:00 GBPNZD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=2.38447 H=2.38632 L=2.38143 C=2.38491
-  2026-12-19 00:00 GBPNZD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=2.38447 H=2.38632 L=2.38143 C=2.38491
-[DATA] AUDNZD  1h rows=4277 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.20617
-  2026-12-19 00:00 AUDNZD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=1.20691 H=1.20732 L=1.2048 C=1.20617
-  2026-12-19 00:00 AUDNZD  TREND                NO_TRADE               weekend window (no new entries) | saw O=1.20691 H=1.20732 L=1.2048 C=1.20617
-  2026-12-19 00:00 AUDNZD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=1.20691 H=1.20732 L=1.2048 C=1.20617
-  2026-12-19 00:00 AUDNZD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=1.20691 H=1.20732 L=1.2048 C=1.20617
-  2026-12-19 00:00 AUDNZD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=1.20691 H=1.20732 L=1.2048 C=1.20617
-[DATA] AUDCAD  1h rows=4278 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.93083
-  2026-12-19 00:00 AUDCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.93309 H=0.93315 L=0.93055 C=0.93083
-  2026-12-19 00:00 AUDCAD  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.93309 H=0.93315 L=0.93055 C=0.93083
-  2026-12-19 00:00 AUDCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.93309 H=0.93315 L=0.93055 C=0.93083
-  2026-12-19 00:00 AUDCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.93309 H=0.93315 L=0.93055 C=0.93083
-  2026-12-19 00:00 AUDCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.93309 H=0.93315 L=0.93055 C=0.93083
-[DATA] AUDCHF  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.56086
-  2026-12-19 00:00 AUDCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.56176 H=0.5619 L=0.5606 C=0.56086
-  2026-12-19 00:00 AUDCHF  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.56176 H=0.5619 L=0.5606 C=0.56086
-  2026-12-19 00:00 AUDCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.56176 H=0.5619 L=0.5606 C=0.56086
-  2026-12-19 00:00 AUDCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.56176 H=0.5619 L=0.5606 C=0.56086
-  2026-12-19 00:00 AUDCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.56176 H=0.5619 L=0.5606 C=0.56086
-[DATA] NZDCAD  1h rows=4277 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.77198
-  2026-12-19 00:00 NZDCAD  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.77302 H=0.77315 L=0.77072 C=0.77198
-  2026-12-19 00:00 NZDCAD  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.77302 H=0.77315 L=0.77072 C=0.77198
-  2026-12-19 00:00 NZDCAD  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.77302 H=0.77315 L=0.77072 C=0.77198
-  2026-12-19 00:00 NZDCAD  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.77302 H=0.77315 L=0.77072 C=0.77198
-  2026-12-19 00:00 NZDCAD  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.77302 H=0.77315 L=0.77072 C=0.77198
-[DATA] NZDCHF  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.46517
-  2026-12-19 00:00 NZDCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.46541 H=0.46552 L=0.4645 C=0.46517
-  2026-12-19 00:00 NZDCHF  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.46541 H=0.46552 L=0.4645 C=0.46517
-  2026-12-19 00:00 NZDCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.46541 H=0.46552 L=0.4645 C=0.46517
-  2026-12-19 00:00 NZDCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.46541 H=0.46552 L=0.4645 C=0.46517
-  2026-12-19 00:00 NZDCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.46541 H=0.46552 L=0.4645 C=0.46517
-[DATA] CADCHF  1h rows=4281 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.6025
-  2026-12-19 00:00 CADCHF  REVERSAL             NO_TRADE               weekend window (no new entries) | saw O=0.60201 H=0.6031 L=0.60133 C=0.6025
-  2026-12-19 00:00 CADCHF  TREND                NO_TRADE               weekend window (no new entries) | saw O=0.60201 H=0.6031 L=0.60133 C=0.6025
-  2026-12-19 00:00 CADCHF  REV_Z2               NO_TRADE               weekend window (no new entries) | saw O=0.60201 H=0.6031 L=0.60133 C=0.6025
-  2026-12-19 00:00 CADCHF  REV_SMART            NO_TRADE               weekend window (no new entries) | saw O=0.60201 H=0.6031 L=0.60133 C=0.6025
-  2026-12-19 00:00 CADCHF  REV_NOROLL           NO_TRADE               weekend window (no new entries) | saw O=0.60201 H=0.6031 L=0.60133 C=0.6025
+[DATA] EURUSD  1h rows=4210 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.06712
+         EURUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPUSD  1h rows=4211 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.27701
+         GBPUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDUSD  1h rows=4214 last 1h=2026-12-18 23:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.64625
+         AUDUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDUSD  1h rows=4214 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.53553
+         NZDUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] USDJPY  1h rows=4187 last 1h=2026-12-18 21:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=161.779
+         USDJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] USDCHF  1h rows=4190 last 1h=2026-12-18 21:00 | completed 4h bars=1090 last 4h close=2026-12-19 00:00 C=0.86928
+         USDCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] USDCAD  1h rows=4217 last 1h=2026-12-18 23:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.4423
+         USDCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURGBP  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.83515
+         EURGBP  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=172.574
+         EURJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=206.629
+         GBPJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=104.521
+         AUDJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURCHF  1h rows=4210 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.92674
+         EURCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] CADJPY  1h rows=4208 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=112.148
+         CADJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] CHFJPY  1h rows=4207 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=186.116
+         CHFJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDJPY  1h rows=4209 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=86.619
+         NZDJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURAUD  1h rows=4210 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.65053
+         EURAUD  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURCAD  1h rows=4212 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.53798
+         EURCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURNZD  1h rows=4212 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.99175
+         EURNZD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPCHF  1h rows=4212 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.10973
+         GBPCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPAUD  1h rows=4215 last 1h=2026-12-18 23:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.97681
+         GBPAUD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPCAD  1h rows=4215 last 1h=2026-12-18 23:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.84185
+         GBPCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPNZD  1h rows=4214 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=2.38491
+         GBPNZD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDNZD  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=1.20617
+         AUDNZD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDCAD  1h rows=4214 last 1h=2026-12-18 23:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.93083
+         AUDCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDCHF  1h rows=4211 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.56086
+         AUDCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDCAD  1h rows=4213 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.77198
+         NZDCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDCHF  1h rows=4211 last 1h=2026-12-18 22:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.46517
+         NZDCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] CADCHF  1h rows=4216 last 1h=2026-12-18 23:00 | completed 4h bars=1089 last 4h close=2026-12-19 00:00 C=0.6025
+         CADCHF  no new completed 4h bar since last run -> nothing to decide
 [ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-18)
 [RESULT] paper trades closed this run: 0
 
