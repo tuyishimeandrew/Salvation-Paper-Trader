@@ -1,4 +1,4 @@
-===== RUN 2026-12-20 06:28 UTC =====
+===== RUN 2026-12-20 13:27 UTC =====
 Verdict counts: no events
 [DATA] requesting 1h Yahoo data for 28 pairs ...
 [DATA] EURUSD  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.06712
