@@ -10475,3 +10475,65 @@ Verdict counts: no events
 [ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-19)
 [RESULT] paper trades closed this run: 0
 
+===== RUN 2026-12-20 01:03 UTC =====
+Verdict counts: no events
+[DATA] requesting 1h Yahoo data for 28 pairs ...
+[DATA] EURUSD  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.06712
+         EURUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPUSD  1h rows=4274 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.27701
+         GBPUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDUSD  1h rows=4277 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.64625
+         AUDUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDUSD  1h rows=4278 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.53553
+         NZDUSD  no new completed 4h bar since last run -> nothing to decide
+[DATA] USDJPY  1h rows=4249 last 1h=2026-12-18 21:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=161.779
+         USDJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] USDCHF  1h rows=4254 last 1h=2026-12-18 21:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.86928
+         USDCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] USDCAD  1h rows=4282 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.4423
+         USDCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURGBP  1h rows=4276 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.83515
+         EURGBP  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURJPY  1h rows=4272 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=172.574
+         EURJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPJPY  1h rows=4272 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=206.629
+         GBPJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDJPY  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=104.521
+         AUDJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURCHF  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.92674
+         EURCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] CADJPY  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=112.148
+         CADJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] CHFJPY  1h rows=4272 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=186.116
+         CHFJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDJPY  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=86.619
+         NZDJPY  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURAUD  1h rows=4273 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.65053
+         EURAUD  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURCAD  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.53798
+         EURCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] EURNZD  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.99175
+         EURNZD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPCHF  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.10973
+         GBPCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPAUD  1h rows=4278 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.97681
+         GBPAUD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPCAD  1h rows=4278 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.84185
+         GBPCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] GBPNZD  1h rows=4277 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=2.38491
+         GBPNZD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDNZD  1h rows=4277 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=1.20617
+         AUDNZD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDCAD  1h rows=4278 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.93083
+         AUDCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] AUDCHF  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.56086
+         AUDCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDCAD  1h rows=4277 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.77198
+         NZDCAD  no new completed 4h bar since last run -> nothing to decide
+[DATA] NZDCHF  1h rows=4275 last 1h=2026-12-18 22:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.46517
+         NZDCHF  no new completed 4h bar since last run -> nothing to decide
+[DATA] CADCHF  1h rows=4281 last 1h=2026-12-18 23:00 | completed 4h bars=1106 last 4h close=2026-12-19 00:00 C=0.6025
+         CADCHF  no new completed 4h bar since last run -> nothing to decide
+[ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-19)
+[RESULT] paper trades closed this run: 0
+
