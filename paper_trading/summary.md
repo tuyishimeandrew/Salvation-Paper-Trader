@@ -1,6 +1,6 @@
 # Project Salvation - FX paper trading
 
-Start: 2026-12-07 UTC | updated: 2026-12-23 10:14 UTC
+Start: 2026-12-07 UTC | updated: 2026-12-23 17:24 UTC
 All figures NET of costs (pips). CORE = researched pairs; EXTENDED = added pairs with assumed costs.
 Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.csv
 
@@ -36,7 +36,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 | REV_Z2                    |       21 |         52.4 |          22.16 |          -16.72 | 1.33 |            1.46 |              3.65 |         76.6 |
 | REV_SMART                 |       61 |         45.9 |          29.78 |          -21.75 | 1.37 |            1.16 |              1.9  |        116.2 |
 | REV_NOROLL                |       57 |         52.6 |          37.31 |          -21.53 | 1.73 |            1.93 |              9.44 |        538.1 |
-| ASIA_BREAKOUT_30_45       |       44 |         45.5 |          25.55 |          -23.04 | 1.11 |            0.92 |             -0.96 |        -42   |
+| ASIA_BREAKOUT_30_45       |       48 |         43.8 |          24.56 |          -24.14 | 1.02 |            0.79 |             -2.83 |       -136   |
 | BASELINE 50/50 (weighted) |      102 |         47.1 |          23.46 |          -20    | 1.17 |            1.04 |              0.45 |         46.1 |
 
 ## EXTENDED - total net pips at 2x costs
@@ -48,7 +48,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 | REV_Z2              |     31   |
 | REV_SMART           |    -22   |
 | REV_NOROLL          |    408.7 |
-| ASIA_BREAKOUT_30_45 |   -134.7 |
+| ASIA_BREAKOUT_30_45 |   -239.7 |
 
 ## Total net pips by pair
 
@@ -57,23 +57,23 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 | AUDCAD |                 nan   |        9.7 |         23.9 |         9.7 |      3.4 |    19.9 |
 | AUDCHF |                   8   |      nan   |        nan   |       nan   |    nan   |   -20   |
 | AUDJPY |                 -31.6 |        1.1 |         64.7 |         1.1 |     44.9 |   111   |
-| AUDNZD |                  -6.5 |      -26.3 |        -23.5 |       -26.3 |     -6.2 |   164.2 |
+| AUDNZD |                 -38.7 |      -26.3 |        -23.5 |       -26.3 |     -6.2 |   164.2 |
 | AUDUSD |                 -14.1 |      -58.6 |        -59   |       -58.6 |    -54   |    99.7 |
 | CADCHF |                 -32.4 |       46.9 |         46.9 |        50.2 |    nan   |    17.5 |
 | CADJPY |                 -96   |      nan   |        nan   |       nan   |    nan   |   -96.9 |
 | CHFJPY |                   2.8 |      240.2 |        282.8 |        65.4 |    -65.3 |   218.3 |
 | EURAUD |                  42.8 |      -43.6 |        -43.6 |       -43.6 |    nan   |    38.4 |
-| EURCAD |                   0.9 |       42.9 |         48.8 |        42.9 |     17.1 |    -4.5 |
+| EURCAD |                   5.7 |       42.9 |         48.8 |        42.9 |     17.1 |    -4.5 |
 | EURCHF |                 -23.5 |       -9.1 |        -11.6 |        -9.1 |    nan   |  -109.1 |
 | EURGBP |                  10.1 |       20.6 |         84.5 |         7.3 |     53.5 |   -25.3 |
 | EURJPY |                   1.2 |      -33.6 |        -20.1 |       -33.6 |     24.2 |   140.7 |
-| EURNZD |                 -10.1 |      -63.7 |        -63.7 |       -71.8 |    -24.8 |    41.2 |
+| EURNZD |                 -43.1 |      -63.7 |        -63.7 |       -71.8 |    -24.8 |    41.2 |
 | EURUSD |                  88   |      -13.9 |          1   |       -13.9 |      0.4 |   138.4 |
 | GBPAUD |                 -32.8 |      -48.6 |        -48.6 |       -48.6 |     -7.3 |   -11.4 |
 | GBPCAD |                  65   |       24.8 |         24.8 |        24.8 |     17.1 |    45.7 |
 | GBPCHF |                 -35.2 |       25   |         25   |        25   |    nan   |  -120.5 |
 | GBPJPY |                  53.4 |      -43.8 |        -43.8 |       -43.8 |     34.1 |  -132.3 |
-| GBPNZD |                 -25.8 |      213.1 |        213.1 |       183.2 |    -44.9 |  -343.8 |
+| GBPNZD |                 -59.4 |      213.1 |        213.1 |       183.2 |    -44.9 |  -343.8 |
 | GBPUSD |                  83.3 |      -62.3 |        -62.3 |       -62.3 |     -1.6 |   200.4 |
 | NZDCAD |                  16.7 |       11.7 |         18.2 |         8   |     27.7 |   -92.3 |
 | NZDCHF |                   0   |       15.2 |         15.2 |        30.3 |    nan   |   -45.2 |
@@ -87,7 +87,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 
 | sleeve              |   MEAN |   STOP |   TARGET |   TIME |   WEEKEND |
 |:--------------------|-------:|-------:|---------:|-------:|----------:|
-| ASIA_BREAKOUT_30_45 |      0 |     14 |       11 |     26 |         0 |
+| ASIA_BREAKOUT_30_45 |      0 |     17 |       11 |     27 |         0 |
 | REVERSAL            |      0 |      0 |        0 |     75 |        12 |
 | REV_NOROLL          |      0 |      0 |        0 |     69 |        13 |
 | REV_SMART           |     11 |      3 |        0 |     62 |        12 |
