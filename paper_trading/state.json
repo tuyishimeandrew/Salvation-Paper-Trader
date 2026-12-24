@@ -2,1009 +2,1009 @@
   "EURUSD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 1.0684902667999268,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.0688328742980957
+    "last_close": 1.0705492496490479
   },
   "GBPUSD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 1.277759313583374,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.2769109010696411
+    "last_close": 1.2794922590255737
   },
   "AUDUSD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 0.6479201316833496,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.6517205238342285
+    "last_close": 0.651932954788208
   },
   "NZDUSD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 0.5360205769538879,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.5384449362754822
+    "last_close": 0.5389092564582825
   },
   "USDJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 161.7239990234375,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 161.906005859375
+    "last_close": 161.9770050048828
   },
   "USDCHF": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 0.8675299882888794,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.864549994468689
+    "last_close": 0.8628799915313721
   },
   "USDCAD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 1.4405499696731567,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.4355000257492065
+    "last_close": 1.4345500469207764
   },
   "EURGBP": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 0.8360400199890137,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.8368300199508667
+    "last_close": 0.8365600109100342
   },
   "EURJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 172.76699829101562,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 173.0240020751953
+    "last_close": 173.34800720214844
   },
   "GBPJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 206.63600158691406,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 206.74099731445312
+    "last_close": 207.1929931640625
   },
   "AUDJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 104.74299621582031,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 105.4990005493164
+    "last_close": 105.5530014038086
   },
   "EURCHF": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 0.9267299771308899,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.9239599704742432
+    "last_close": 0.923520028591156
   },
   "CADJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 112.26499938964844,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 112.7760009765625
+    "last_close": 112.89800262451172
   },
   "CHFJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 186.3979949951172,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 187.24000549316406
+    "last_close": 187.68299865722656
   },
   "NZDJPY": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 86.6520004272461,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 87.16600036621094
+    "last_close": 87.26799774169922
   },
   "EURAUD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 1.6492400169372559,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.639870047569275
+    "last_close": 1.64205002784729
   },
   "EURCAD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 1.5387599468231201,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.5341099500656128
+    "last_close": 1.5353200435638428
   },
   "EURNZD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 1.9934699535369873,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.9845099449157715
+    "last_close": 1.9858399629592896
   },
   "GBPCHF": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 1.1085000038146973,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.1039700508117676
+    "last_close": 1.10371994972229
   },
   "GBPAUD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 1.9725699424743652,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.9594500064849854
+    "last_close": 1.9627200365066528
   },
   "GBPCAD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 1.840440034866333,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.8331199884414673
+    "last_close": 1.8351600170135498
   },
   "GBPNZD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 2.3841700553894043,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 2.3715600967407227
+    "last_close": 2.3737099170684814
   },
   "AUDNZD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 1.20864999294281,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 1.2101099491119385
+    "last_close": 1.2093600034713745
   },
   "AUDCAD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 0.9329400062561035,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.9354400038719177
+    "last_close": 0.9349499940872192
   },
   "AUDCHF": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 0.5618399977684021,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.5633000135421753
+    "last_close": 0.5622900128364563
   },
   "NZDCAD": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": -1,
           "entry": 0.7717999815940857,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.7728599905967712
+    "last_close": 0.7729799747467041
   },
   "NZDCHF": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 0.4648300111293793,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.46535998582839966
+    "last_close": 0.46491000056266785
   },
   "CADCHF": {
     "sleeves": {
       "REVERSAL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "TREND": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": {
           "side": 1,
           "entry": 0.602150022983551,
           "entry_time": "2026-12-21 04:00:00+00:00",
-          "bars": 19,
+          "bars": 21,
           "stop": null
         },
         "pending": null
       },
       "REV_Z2": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_SMART": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       },
       "REV_NOROLL": {
-        "last_end": "2026-12-24 08:00:00+00:00",
+        "last_end": "2026-12-24 16:00:00+00:00",
         "pos": null,
         "pending": null
       }
     },
-    "last_close": 0.6022099852561951
+    "last_close": 0.601419985294342
   }
 }
