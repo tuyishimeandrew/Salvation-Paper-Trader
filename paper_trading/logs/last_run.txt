@@ -1,4 +1,4 @@
-===== RUN 2026-12-26 13:16 UTC =====
+===== RUN 2026-12-26 18:10 UTC =====
 Verdict counts: WAITING=4
 [DATA] requesting 1h Yahoo data for 28 pairs ...
 [DATA] EURUSD  1h rows=4258 last 1h=2026-12-25 22:00 | completed 4h bars=1102 last 4h close=2026-12-26 00:00 C=1.07043
@@ -27,7 +27,7 @@ Verdict counts: WAITING=4
          EURCHF  no new completed 4h bar since last run -> nothing to decide
 [DATA] CADJPY  1h rows=4260 last 1h=2026-12-25 22:00 | completed 4h bars=1103 last 4h close=2026-12-26 00:00 C=112.858
          CADJPY  no new completed 4h bar since last run -> nothing to decide
-[DATA] CHFJPY  1h rows=4259 last 1h=2026-12-25 22:00 | completed 4h bars=1103 last 4h close=2026-12-26 00:00 C=187.814
+[DATA] CHFJPY  1h rows=4259 last 1h=2026-12-25 22:00 | completed 4h bars=1103 last 4h close=2026-12-26 00:00 C=187.531
          CHFJPY  no new completed 4h bar since last run -> nothing to decide
 [DATA] NZDJPY  1h rows=4260 last 1h=2026-12-25 22:00 | completed 4h bars=1103 last 4h close=2026-12-26 00:00 C=87.379
          NZDJPY  no new completed 4h bar since last run -> nothing to decide
