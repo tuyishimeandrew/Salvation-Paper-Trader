@@ -13493,3 +13493,7 @@ run_utc,pair,sleeve,group,bar_end_utc,verdict,detail
 2026-12-26 00:07,CADJPY,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,NO_TRADE,"NO_SIGNAL: asia high 113.022 low 112.673 (range 34.9 pips), 07:00 bar close 112.784 -> inside range"
 2026-12-26 00:07,CHFJPY,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,NO_TRADE,"NO_SIGNAL: asia high 187.916 low 186.821 (range 109.5 pips), 07:00 bar close 187.566 -> inside range"
 2026-12-26 00:07,NZDJPY,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,NO_TRADE,"NO_SIGNAL: asia high 87.338 low 86.968 (range 37.0 pips), 07:00 bar close 87.153 -> inside range"
+2026-12-26 06:01,USDJPY,ASIA_BREAKOUT_30_45,CORE,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 06:01,USDCHF,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 06:01,EURGBP,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 06:01,EURCHF,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
