@@ -17971,3 +17971,5 @@ run_utc,pair,sleeve,group,bar_end_utc,verdict,detail
 2027-01-02 06:34,CADCHF,REV_NOROLL,EXTENDED,2027-01-02 00:00,NO_TRADE,weekend window (no new entries) | saw O=0.6048 H=0.6048 L=0.60388 C=0.6048
 2027-01-02 06:34,USDCHF,ASIA_BREAKOUT_30_45,EXTENDED,2027-01-01 00:00,WAITING,15m data for this day not published yet; retry next run
 2027-01-02 06:34,EURCHF,ASIA_BREAKOUT_30_45,EXTENDED,2027-01-01 00:00,WAITING,15m data for this day not published yet; retry next run
+2027-01-02 14:36,USDCHF,ASIA_BREAKOUT_30_45,EXTENDED,2027-01-01 00:00,WAITING,15m data for this day not published yet; retry next run
+2027-01-02 14:36,EURCHF,ASIA_BREAKOUT_30_45,EXTENDED,2027-01-01 00:00,WAITING,15m data for this day not published yet; retry next run
